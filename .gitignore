@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env*
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# Database
+data/
+*.sqlite*
+*.db*
+
+# Private network captures
+*.pcap*
+*.cap
+!captures/portfolio_demo.pcap
+!captures/traffic_model_demo.pcap
+
+# Exports
+*.csv
+*.pdf
+!docs/sample-report.pdf
+exports/
+
+# Development files
+.vscode/
+.idea/
+*.bak
+*.log
+.DS_Store
